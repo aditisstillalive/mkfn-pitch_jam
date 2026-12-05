@@ -23,7 +23,9 @@ const pitch: Record<"Name" | "Hook" | "Core loop" | "Why replay", string> = {
   "Name": "Hearsay Hollow",
   "Hook": "You are the village gossip, and every rumor you start mutates one word at a time as neighbors pass it on, so steering it is a puzzle you never fully control.",
   "Core loop": "Whisper three words (\"baker loves widow\") to the milkmaid, then watch them hop door to door on a tiny map, each villager swapping a word they mishear or prefer, racing the market bell.",
-  "Why replay": "Each run deals twelve villagers new hearing quirks, grudges and secrets plus a goal card (a wedding, a resignation, a goat elected mayor), so the same whisper lands somewhere new.",
+  // Pass 2, after re-reading criterion 2 ("what specifically draws a player back"): pass 1 named
+  // what changes but not the pull. A shared daily village and a whisper count to beat give it one.
+  "Why replay": "Each run deals twelve villagers new mishearings, grudges and secrets plus a goal card (a wedding, a resignation, a goat elected mayor); a shared daily village and a whisper count to beat pull you back for the shortest rumor that works.",
 };
 
 const text = Object.entries(pitch).map(([k, v]) => `${k}: ${v}`).join("\n");
