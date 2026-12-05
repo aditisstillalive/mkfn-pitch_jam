@@ -22,10 +22,12 @@ const MAX_CHARS = 800, MAX_WORDS = 120;
 const pitch: Record<"Name" | "Hook" | "Core loop" | "Why replay", string> = {
   "Name": "Hearsay Hollow",
   "Hook": "You are the village gossip, and every rumor you start mutates one word at a time as neighbors pass it on, so steering it is a puzzle you never fully control.",
-  "Core loop": "Whisper three words (\"baker loves widow\") to the milkmaid, then watch them hop door to door on a tiny map, each villager swapping a word they mishear or prefer, racing the market bell.",
+  // Review (agy): "up to three words" states the rule rather than one fixed length, and "the rumor"
+  // (not "them") makes clear what travels; "a par whisper count" gives the score a golf-style target.
+  "Core loop": "Whisper up to three words (\"baker loves widow\") to the milkmaid, then watch the rumor hop door to door on a tiny map, each villager swapping a word they mishear or prefer, racing the market bell.",
   // Pass 2, after re-reading criterion 2 ("what specifically draws a player back"): pass 1 named
   // what changes but not the pull. A shared daily village and a whisper count to beat give it one.
-  "Why replay": "Each run deals twelve villagers new mishearings, grudges and secrets plus a goal card (a wedding, a resignation, a goat elected mayor); a shared daily village and a whisper count to beat pull you back for the shortest rumor that works.",
+  "Why replay": "Each run deals twelve villagers new mishearings, grudges and secrets plus a goal card (a wedding, a resignation, a goat elected mayor); a shared daily village and a par whisper count pull you back for the shortest rumor that works.",
 };
 
 const text = Object.entries(pitch).map(([k, v]) => `${k}: ${v}`).join("\n");
